@@ -1,0 +1,8 @@
+node_modules/
+.void/
+dist/
+.wrangler/
+.env.local
+.env
+*.log
+.DS_Store
